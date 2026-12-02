@@ -25,4 +25,4 @@ The page is a single static `index.html`, hosted on **AWS Amplify Hosting** and 
 
 ## Credits
 
-Data: U.S. Geological Survey earthquake feed. Basemap: © OpenStreetMap contributors. Map library: Leaflet. AI tools: Claude (Anthropic) helped draft the code and this README; I reviewed and tested it.
+Data: U.S. Geological Survey earthquake feed. Basemap: © OpenStreetMap contributors. Map library: Leaflet. AI tools: I used claude and chatgpt to review and debug the code for my html.
